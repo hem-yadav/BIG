@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node dist/app.js",
-    "build": "tsc",
-    "dev": "nodemon src/app.ts",
+    "start": "node init && node dist/app.js",
+    "build": "node init && tsc",
+    "dev": "node init && nodemon src/app.ts",
     "test": "jest"
   },
   "keywords": [],
@@ -26,6 +26,7 @@
     "express-handlebars": "^7.1.2",
     "express-session": "^1.17.3",
     "mongoose": "^7.5.1",
+    "node-fetch": "^3.3.2",
     "passport": "^0.6.0",
     "passport-azure-ad": "^4.3.5"
   },
